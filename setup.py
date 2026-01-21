@@ -37,8 +37,8 @@ setup(
     url='https://github.com/collective/abfab.plone',
     project_urls={
         'PyPI': 'https://pypi.python.org/pypi/abfab.plone',
-        'Source': 'https://github.com/collective/abfab.plone',
-        'Tracker': 'https://github.com/collective/abfab.plone/issues',
+        'Source': 'https://github.com/ebrehault/abfab.plone',
+        'Tracker': 'https://github.com/ebrehault/abfab.plone/issues',
         # 'Documentation': 'https://abfab.plone.readthedocs.io/en/latest/',
     },
     license='GPL version 2',
